@@ -1,0 +1,8 @@
+{
+  "name": "Buster: The Weekly Spending Bully",
+  "description": "An Android-certified personal finance app where a humorously hard-hitting, cash-shaming bully coach audits your weekly spending leaks and roasts your impulse choices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
